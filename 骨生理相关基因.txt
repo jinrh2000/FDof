@@ -1,0 +1,167 @@
+骨生理/成骨细胞分化相关基因很多，按**成骨分化阶段**和**功能模块**分类，下面是常用且相对经典的一批。
+
+## 一、成骨细胞分化核心转录因子
+
+这些通常用于判断成骨谱系承诺和成骨分化启动。
+
+| 基因            | 常用名称                                       | 主要意义                        |
+| ------------- | ------------------------------------------ | --------------------------- |
+| RUNX2         | Runt-related transcription factor 2        | 成骨分化核心转录因子，早期成骨标志           |
+| SP7/OSX       | Osterix                                    | RUNX2下游关键转录因子，成骨前体向成骨细胞分化必需 |
+| DLX5          | Distal-less homeobox 5                     | 促进成骨分化，参与RUNX2/OSX调控        |
+| MSX2          | Msh homeobox 2                             | 参与骨发育和成骨分化调控                |
+| ATF4          | Activating transcription factor 4          | 调控成骨细胞成熟、胶原合成和矿化            |
+| SATB2         | Special AT-rich sequence-binding protein 2 | 促进颅颌面骨发育和成骨分化               |
+| TWIST1/TWIST2 | Twist family transcription factors         | 多作为成骨分化负调控或骨发育调控因子          |
+
+## 二、成骨细胞功能与基质形成相关基因
+
+这些常用于评价成骨细胞合成骨基质和矿化能力。
+
+| 基因     | 常用名称                                               | 主要意义                           |
+| ------ | -------------------------------------------------- | ------------------------------ |
+| ALPL   | ALP/碱性磷酸酶                                          | 早–中期成骨分化和矿化前期标志                |
+| COL1A1 | I型胶原α1链                                            | 骨基质主要胶原成分，成骨基质形成标志             |
+| COL1A2 | I型胶原α2链                                            | 与COL1A1共同构成I型胶原                |
+| BGLAP  | OCN/骨钙素                                            | 成熟成骨细胞和矿化相关标志；小鼠常见Bglap/Bglap2 |
+| SPP1   | OPN/骨桥蛋白                                           | 骨基质蛋白，参与矿化、细胞黏附和骨重塑            |
+| IBSP   | BSP/骨涎蛋白                                           | 骨矿化和成骨细胞成熟相关                   |
+| SPARC  | Osteonectin/骨连接蛋白                                  | 骨基质组织和矿化相关                     |
+| MGP    | Matrix Gla protein                                 | 矿化调控，常与异常钙化/骨矿化相关              |
+| DMP1   | Dentin matrix protein 1                            | 成骨细胞晚期/骨细胞相关，参与矿化              |
+| MEPE   | Matrix extracellular phosphoglycoprotein           | 骨基质矿化调控                        |
+| PHEX   | Phosphate regulating endopeptidase                 | 磷代谢和骨矿化相关                      |
+| ENPP1  | Ectonucleotide pyrophosphatase/phosphodiesterase 1 | 焦磷酸代谢，调控矿化                     |
+| ANKH   | ANKH inorganic pyrophosphate transport regulator   | 调控焦磷酸外排和矿化                     |
+
+## 三、骨细胞相关基因
+
+如果关注骨稳态、骨细胞成熟、骨细胞调控成骨/破骨，下面这些更重要。
+
+| 基因            | 常用名称                           | 主要意义                |
+| ------------- | ------------------------------ | ------------------- |
+| SOST          | Sclerostin/硬化蛋白                | 骨细胞分泌的Wnt抑制因子，抑制成骨  |
+| DMP1          | DMP1                           | 骨细胞成熟和骨矿化相关经典标志     |
+| PHEX          | PHEX                           | 骨细胞/骨矿化/磷代谢相关       |
+| MEPE          | MEPE                           | 骨细胞和骨矿化调控相关         |
+| FGF23         | Fibroblast growth factor 23    | 骨细胞来源，调控磷代谢和矿化      |
+| PDPN/E11      | Podoplanin                     | 早期骨细胞/骨细胞突起形成相关     |
+| PTH1R         | Parathyroid hormone receptor 1 | 成骨细胞/骨细胞中重要的PTH响应受体 |
+| RANKL/TNFSF11 | RANKL                          | 骨细胞调控破骨细胞生成的重要因子    |
+| OPG/TNFRSF11B | OPG                            | RANKL诱导破骨的拮抗因子      |
+| CX43/GJA1     | Connexin 43                    | 骨细胞间隙连接和骨细胞网络功能相关   |
+
+需要注意：**SOST更偏骨细胞成熟标志和成骨抑制因子**，不是典型“成骨细胞分化增强”的正向标志。SOST升高通常提示骨细胞成熟或成骨抑制信号增强，具体要结合模型解释。
+
+## 四、Wnt/β-catenin通路相关基因
+
+Wnt通路是成骨分化和骨量维持的核心通路。
+
+| 基因          | 常用名称               | 主要意义                 |
+| ----------- | ------------------ | -------------------- |
+| WNT3A       | Wnt3a              | 经典Wnt信号激活，促进成骨       |
+| WNT10B      | Wnt10b             | 促进成骨分化和骨量增加          |
+| CTNNB1      | β-catenin          | 经典Wnt通路核心分子          |
+| LEF1        | LEF1               | β-catenin下游转录因子      |
+| TCF7/TCF7L2 | TCF family         | Wnt下游转录调控            |
+| LRP5        | Wnt共受体             | 骨量调控关键受体             |
+| LRP6        | Wnt共受体             | 促进经典Wnt信号            |
+| FZD家族       | Frizzled receptors | Wnt受体                |
+| AXIN2       | Axin2              | 经典Wnt通路靶基因，常作为通路激活读数 |
+| DKK1        | Dickkopf-1         | Wnt抑制因子，抑制成骨         |
+| SOST        | Sclerostin         | Wnt抑制因子，骨细胞来源        |
+| GSK3B       | GSK3β              | β-catenin降解复合体成员     |
+
+## 五、BMP/TGF-β通路相关基因
+
+BMP信号对成骨分化尤其重要。
+
+| 基因          | 常用名称                              | 主要意义                |
+| ----------- | --------------------------------- | ------------------- |
+| BMP2        | Bone morphogenetic protein 2      | 强成骨诱导因子             |
+| BMP4        | BMP4                              | 促进成骨分化和骨发育          |
+| BMP7        | BMP7                              | 骨形成和骨修复相关           |
+| BMPR1A      | BMP receptor type 1A              | BMP受体               |
+| BMPR1B      | BMP receptor type 1B              | BMP受体               |
+| BMPR2       | BMP receptor type 2               | BMP受体               |
+| SMAD1       | Smad1                             | BMP下游信号分子           |
+| SMAD5       | Smad5                             | BMP下游信号分子           |
+| SMAD8/SMAD9 | Smad8/9                           | BMP下游信号分子           |
+| ID1/ID2/ID3 | Inhibitor of DNA binding proteins | BMP下游靶基因            |
+| NOG         | Noggin                            | BMP拮抗因子             |
+| GREM1       | Gremlin 1                         | BMP拮抗因子             |
+| TGFB1       | TGF-β1                            | 调控成骨前体增殖和分化，阶段依赖性明显 |
+| SMAD2/SMAD3 | TGF-β下游Smad                       | TGF-β信号读数           |
+
+## 六、成骨-破骨偶联相关基因
+
+如果研究骨稳态，尤其是成骨细胞/骨细胞对破骨的调控，下面这些很关键。
+
+| 基因        | 常用名称          | 主要意义                 |
+| --------- | ------------- | -------------------- |
+| TNFSF11   | RANKL         | 促进破骨细胞分化             |
+| TNFRSF11B | OPG           | RANKL诱导破骨的抑制因子       |
+| CSF1      | M-CSF         | 破骨前体存活和分化必需          |
+| IL6       | IL-6          | 炎症性骨吸收相关             |
+| IL11      | IL-11         | 骨重塑相关细胞因子            |
+| PTGS2     | COX-2         | PGE2合成相关，参与骨形成/骨吸收调控 |
+| PTHLH     | PTHrP         | 骨发育、骨重塑和钙代谢相关        |
+| SEMA3A    | Semaphorin 3A | 促进成骨、抑制破骨，骨保护作用      |
+| SEMA4D    | Semaphorin 4D | 破骨来源，抑制成骨            |
+| EFNB2     | Ephrin-B2     | 成骨-破骨偶联相关            |
+| EPHB4     | EphB4         | 与EFNB2相互作用，参与骨重塑偶联   |
+
+## 七、骨矿化和磷酸盐代谢相关基因
+
+这些适合用于评价矿化能力或矿化异常。
+
+| 基因       | 常用名称                                           | 主要意义          |
+| -------- | ---------------------------------------------- | ------------- |
+| ALPL     | ALP                                            | 促进无机磷释放，矿化关键酶 |
+| PHOSPHO1 | Phosphoethanolamine/phosphocholine phosphatase | 基质小泡矿化相关      |
+| SLC20A1  | PiT1                                           | 磷酸盐转运，成骨矿化相关  |
+| SLC20A2  | PiT2                                           | 磷酸盐转运相关       |
+| ENPP1    | ENPP1                                          | 产生焦磷酸，抑制过度矿化  |
+| ANKH     | ANKH                                           | 焦磷酸外排相关       |
+| PHEX     | PHEX                                           | 磷代谢和骨矿化       |
+| FGF23    | FGF23                                          | 磷代谢调控         |
+| MGP      | MGP                                            | 抑制异常矿化        |
+| DMP1     | DMP1                                           | 矿化和骨细胞成熟      |
+
+## 八、常用成骨分化实验中的推荐检测组合
+
+如果是**体外成骨诱导qPCR/WB/IHC/IF**，一般不需要全做，可以按阶段选：
+
+**早期成骨分化：**
+RUNX2、SP7/OSX、ALPL、COL1A1
+
+**中期基质形成：**
+COL1A1、SPP1/OPN、IBSP/BSP、SPARC
+
+**晚期成熟和矿化：**
+BGLAP/OCN、DMP1、PHEX、MEPE、ALPL
+
+**骨细胞成熟/骨细胞功能：**
+DMP1、SOST、PHEX、FGF23、PDPN/E11、GJA1/CX43
+
+**Wnt通路成骨读数：**
+CTNNB1、AXIN2、LEF1、LRP5、LRP6、DKK1、SOST
+
+**成骨-破骨偶联：**
+TNFSF11/RANKL、TNFRSF11B/OPG、CSF1、SEMA3A、SEMA4D、EFNB2、EPHB4
+
+## 九、如果只想选一套“经典成骨分化panel”
+
+我建议最常用、最稳妥的一组是：
+
+**RUNX2、SP7/OSX、ALPL、COL1A1、SPP1/OPN、IBSP/BSP、BGLAP/OCN**
+
+如果你的研究涉及骨细胞或骨稳态，可以额外加：
+
+**DMP1、SOST、PHEX、FGF23、RANKL/TNFSF11、OPG/TNFRSF11B**
+
+如果你的研究涉及Wnt通路，可以额外加：
+
+**CTNNB1、AXIN2、LEF1、LRP5、DKK1、SOST**
+
+总体上，**OCN/BGLAP、RUNX2、ALPL、COL1A1、SP7/OSX、OPN/SPP1、BSP/IBSP**是最经典的成骨分化标志；**DMP1、SOST、PHEX、FGF23**更偏骨细胞成熟和骨稳态调控；**RANKL/OPG**更偏成骨细胞/骨细胞调控破骨的骨重塑轴。
